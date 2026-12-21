@@ -15,3 +15,4 @@
 | 2026-12-09 | [NumPy로 LiDAR 다루기: 선택, 조건, 좌표](kant/2026-12/12-09-numpy-lidar.md) |
 | 2026-12-10 | [C++ 빌드: 컴파일, 링크, CMake](kant/2026-12/12-10-cpp-build.md) |
 | 2026-12-14 | [C++ 기초: 메모리, 소유권, 다형성, STL / AI 시대 개발자 역량](kant/2026-12/12-14-cpp-basics.md) · [실습 풀이](kant/2026-12/12-14-cpp-exercises/README.md) |
+| 2026-12-21 | [ROS 2 기초와 Executor (CH09)](kant/2026-12/12-21-ros2-basics-executor.md) · [ROS 2 토픽 입문 (CH10)](kant/2026-12/12-21-ros2-topic.md) |
