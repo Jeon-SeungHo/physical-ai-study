@@ -16,3 +16,4 @@
 | 2026-12-10 | [C++ 빌드: 컴파일, 링크, CMake](kant/2026-12/12-10-cpp-build.md) |
 | 2026-12-14 | [C++ 기초: 메모리, 소유권, 다형성, STL / AI 시대 개발자 역량](kant/2026-12/12-14-cpp-basics.md) · [실습 풀이](kant/2026-12/12-14-cpp-exercises/README.md) |
 | 2026-12-21 | [ROS 2 기초와 Executor (CH09)](kant/2026-12/12-21-ros2-basics-executor.md) · [ROS 2 토픽 입문 (CH10)](kant/2026-12/12-21-ros2-topic.md) |
+| 2026-12-22 | [ROS 2 TF2 좌표 변환 (CH14)](kant/2026-12/12-22-ros2-tf2.md) |
